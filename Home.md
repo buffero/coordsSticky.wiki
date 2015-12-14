@@ -6,3 +6,5 @@ The window is draggable and can be put anywhere on the screen.
 Entering coordinates in overworld field will calculate nether coordinate and vice versa.
 
 To exit the app right click on the windows bar and "Close Window"
+
+Executable url: http://www.speedyshare.com/eMGbY/CoordsApp.zip
