@@ -10,4 +10,4 @@ Entering coordinates in overworld field will calculate nether coordinate and vic
 To exit the app right click on the windows bar and "Close Window"
 
 Compile the code yourself or use the already compiled executable below:
-http://www.speedyshare.com/eMGbY/CoordsApp.zip
+https://github.com/buffero/coordsSticky/releases/download/1.1/ShowCoords.zip
